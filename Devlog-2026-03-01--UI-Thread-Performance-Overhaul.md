@@ -169,4 +169,4 @@ All background P4 work follows these patterns:
 | UI freeze on entity click | 2-11s to 0s (cached) / non-blocking (first click) |
 | Startup sync count delay | ~12s blocking to background with signal |
 | Sync cancel | Segfault to instant clean termination |
-| Issues closed | [#4](https://github.com/StudioWildcard/tk-swc-perforce-sync/issues/4), [#5](https://github.com/StudioWildcard/tk-swc-perforce-sync/issues/5) |
+| Issues closed | [#3](https://github.com/StudioWildcard/tk-swc-perforce-sync/issues/3), [#4](https://github.com/StudioWildcard/tk-swc-perforce-sync/issues/4), [#5](https://github.com/StudioWildcard/tk-swc-perforce-sync/issues/5) |
